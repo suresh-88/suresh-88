@@ -22,7 +22,9 @@
   <img height="180em" src="https://streak-stats.demolab.com/?user=suresh-88&theme=nightowl&hide_border=true&cache_seconds=86400" alt="suresh-88's GitHub Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/suresh-88/suresh-88/main/profile-activity-graph.svg" alt="suresh-88's Activity Graph" width="100%" />
+  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=suresh-88&theme=dracula" alt="suresh-88's Activity Graph" width="100%" />
+  </a>
 </p>
 
 ## 🛠️ Languages & Tools
